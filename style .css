@@ -1,0 +1,390 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    width: 85%;
+    margin:0 auto ;
+}
+
+.header{
+    min-height: 100vb;
+    background-image: url(pro.jpg);
+    height: auto;
+    width: auto;
+    background-position:center ;
+    background-size: cover ,auto ;
+    background: linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url(pro.jpg);
+}
+
+.nav {
+    position: sticky;
+    background-color: black;
+    padding: 20px 0px 50px 1px;
+    word-spacing: 1px;
+    background: linear-gradient(to right ,black,blue,gray);
+}
+
+.logo{
+    float:left ;
+	clear: both;
+}
+.logo a {
+    color:wheat ;
+    text-decoration:none ;
+    color: rgb(99, 129, 129);
+    text-decoration: none;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: Arial;
+    font-weight: 100;
+    letter-spacing: 1px;
+    display: flex;
+    
+}
+
+.main-nav{
+    float: right;
+}
+
+.main-nav ul {
+    margin-top: 10px;
+}
+.main-nav ul li{
+    display: inline;
+}
+.main-nav li a {
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 16px;
+    color: white;
+    text-transform: uppercase;
+    font-family: a;
+    font-weight: 100;
+    letter-spacing: 1px;
+    transition: all 1s;
+}
+
+.main-nav ul li a:hover{
+    color: rgb(167, 255, 3);
+    padding: 15px;
+    font-size: 25px;
+}
+
+.we :hover{
+    color: rgb(83, 83, 172);
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: 0.5s ease;
+}
+
+ul li{
+    color: white;
+    font-size: 20px;
+    margin-top: 15px;
+    margin-right: 0px;
+    margin-bottom: 15px;
+    margin-left: 2px;
+}
+.hero{
+    width: 80%;
+    margin: 100px auto 0 auto;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #FFF;
+}
+hr{
+    width: 50%;
+    margin: 20px auto;
+    border: solid 1px lawngreen;   
+}
+
+.hero p{
+    font-size: 18px;
+    margin: 25px 25%;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    font-size: 13px;
+}
+
+
+.hero a{
+    text-decoration: none;
+    color: aqua;
+    padding: 10px 20px;
+    border: solid 1px lightseagreen;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero a :hover{
+    font-size: 20px;
+    background-color: blueviolet;
+    transform: scale(1.1);
+    transition: 0.5s ;
+}
+
+.design{
+    text-align: center;
+    padding: 30px 0;
+    background-color: #eee;
+    margin-top: 50px;
+}
+.design h2 {
+    font-size: 36px;
+    letter-spacing: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.design p {
+    font-size: 18px;
+    color: #828282;
+    text-align: justify;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    margin-top: 30px;
+}
+.icons {
+    padding: 50px 0px;
+}
+
+.row{
+    width: 90%;
+    margin: auto;
+}
+
+.icon{
+    /* التعديلات هنا: */
+    float: left;
+    /* نستخدم 31.33% لتقسيم الـ 100% على 3 عناصر */
+    width: 31.33%; 
+    /* نستخدم هامش أصغر بين العناصر (للتجربة: 3% بين العناصر) */
+    margin-right: 3%;
+    text-align: center;
+}
+
+/* قاعدة جديدة ومهمة: إزالة الهامش الأيمن من العنصر الثالث (الأخير) */
+.icon:nth-child(3) {
+    margin-right: 0;
+}
+
+.icon i{
+    background-color: #8381ff;
+    padding: 22px ;
+    color: white;
+    font-size: 36px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+}
+.icon i:hover{
+    background-color: rgb(1, 2, 0);
+    margin:20px;
+    lighting-color: #ffffff;
+    background: linear-gradient(to right,blue, lightblue);
+    transition: 0.5s ease
+}
+
+.icon h3{
+    font-family: Arial;
+    letter-spacing: 1px;
+    color: black;
+}
+
+.icon p{
+    font-size: 18px;
+    color: #828282;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.gallery{
+    padding: 50px 0px;
+}
+
+.info{
+    text-align: center;
+}
+
+.info h2 {
+    font-size: 36px;
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: black;
+}
+.info p {
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #828282;
+    margin-bottom: 25px;
+}
+
+.x-row{
+    width: 100%;
+    display: flex;
+    margin: auto;
+}
+.x-row .item{
+    width: 31%;
+    margin: 1%;
+    display: flex;
+    float: left;
+    position: relative;
+}
+.x-row .item img{
+    width: 100%;
+    border-radius: 12px;
+}
+
+
+.item {
+    position: relative;
+    overflow: hidden; /* عشان الأيقونات ما تطلعش بره الصورة */
+}
+
+.item img {
+    width: 100%;
+    border-radius: 12px;
+    transition: 0.5s ease;
+}
+
+/* تنسيق الـ overlay */
+.overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* مسافة بين الأيقونات */
+    opacity: 0;
+    transition: 0.5s ease;
+    border-radius: 12px;
+}
+
+/* الأيقونات نفسها */
+.overlay i {
+    color: white;
+    font-size: 28px;
+    background-color: rgba(255,255,255,0.2);
+    padding: 12px;
+    border-radius: 50%;
+    transition: 0.3s;
+    cursor:pointer;
+}
+
+/* لما الماوس ييجي على الصورة */
+.item:hover .overlay {
+    opacity: 1;
+}
+
+.item:hover img {
+    transform: scale(1.1);
+}
+
+.overlay i:hover {
+    background-color: #61c2f7;
+    color: black;
+}
+
+.contact{
+    background-image: url(images/hack.jpg);
+    background-size: cover;
+    height: 600px;
+    padding: 50px 0;
+    position: relative
+}
+.contact-overlay{
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background-color: #2d395099;
+}
+.contact-info{
+    text-align: center;
+    margin-top: 100px;
+}
+
+.contact-info h2{
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.contact-info p {
+    color: #828281;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 40px;
+}
+
+.contact-form{
+    width: 600px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+
+.contact-form input[type=text], input[type=email],textarea{
+    width: 600px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: transparent;
+    display: block;
+}
+
+span{
+    background: transparent;
+    padding: 10px 30px;
+    color: white;
+    font-size: 16px;
+    margin-left: 40px;
+    color: white;
+    float: left;
+}
+
+input[type=checkbox]{
+    margin-top: 20px;
+}
+input[type=submit]{
+    background: transparent;
+    padding: 10px 30px;
+    color: white;
+    font-size: 16px;
+    border: solid 2px rgb(0, 20, 34);
+    border-radius: 10px;
+}
+
+.footer{
+    padding: 25px;
+    background: linear-gradient(to right, gray, black);
+    text-align: right;
+}
+.footer a{
+    text-decoration: none;
+    font-size: 36px;
+    margin: 5px;
+    color: #272fa1;
+}
+
+.test{
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    cursor: crosshair;
+}
